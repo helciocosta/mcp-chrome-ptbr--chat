@@ -1,4 +1,22 @@
 # Chrome MCP Server 🚀
+---
+## 🗺️ Roadmap de Desenvolvimento
+
+Esta é uma lista de melhorias e funcionalidades planejadas para esta versão do projeto.
+
+### Funcionalidade Principal: Interface de Chat no Pop-up
+- [ ] **Objetivo:** Transformar o painel de configurações em uma interface de chat funcional para interagir diretamente com a IA.
+- [ ] **Plano de Ação:**
+    1.  **Componentes da UI:** Editar `app/vue/popup/App.vue` para adicionar:
+        - Um campo de input de texto para as perguntas do usuário.
+        - Uma área de scroll para exibir o histórico da conversa.
+        - Um botão de "Enviar".
+    2.  **Gerenciamento de Estado:** Manter o estado da conversa (mensagens, status de carregamento).
+    3.  **Comunicação com o Backend:** Conectar a interface ao `background script` para enviar os prompts do usuário e receber as respostas da IA em tempo real.
+
+### Melhorias e Correções de Bugs
+- [ ] **Motor Semântico Opcional:** Adicionar um botão no painel de configurações para "Ativar/Desativar Motor Semântico". Isso removeria a necessidade de modificar o código-fonte para garantir a compatibilidade com hardware antigo.
+- [ ] **Contribuição para o Projeto Original:** Criar um Pull Request para o repositório `hangwin/mcp-chrome` com a tradução `pt-BR` para que ela seja incorporada oficialmente.
 
 [![Stars](https://img.shields.io/github/stars/hangwin/mcp-chrome)](https://img.shields.io/github/stars/hangwin/mcp-chrome)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
