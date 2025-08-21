@@ -1,0 +1,117 @@
+#!/bin/bash
+
+# Script para traduzir o arquivo messages.json para pt_BR usando jq
+
+echo "Traduzindo o arquivo messages.json para Português do Brasil..."
+
+jq \
+  '.extensionDescription.message = "Expõe as capacidades do navegador com o seu próprio Chrome" |
+   .nativeServerConfigLabel.message = "Configuração do Servidor Nativo" |
+   .semanticEngineLabel.message = "Motor Semântico" |
+   .embeddingModelLabel.message = "Modelo de Embedding" |
+   .indexDataManagementLabel.message = "Gerenciamento de Dados de Índice" |
+   .modelCacheManagementLabel.message = "Gerenciamento de Cache de Modelos" |
+   .statusLabel.message = "Status" |
+   .runningStatusLabel.message = "Status de Execução" |
+   .connectionStatusLabel.message = "Status da Conexão" |
+   .lastUpdatedLabel.message = "Última Atualização:" |
+   .connectButton.message = "Conectar" |
+   .disconnectButton.message = "Desconectar" |
+   .connectingStatus.message = "Conectando..." |
+   .connectedStatus.message = "Conectado" |
+   .disconnectedStatus.message = "Desconectado" |
+   .detectingStatus.message = "Detectando..." |
+   .serviceRunningStatus.message = "Serviço Rodando (Porta: $PORT$)" |
+   .serviceNotConnectedStatus.message = "Serviço Não Conectado" |
+   .connectedServiceNotStartedStatus.message = "Conectado, Serviço Não Iniciado" |
+   .mcpServerConfigLabel.message = "Configuração do Servidor MCP" |
+   .connectionPortLabel.message = "Porta de Conexão" |
+   .refreshStatusButton.message = "Atualizar Status" |
+   .copyConfigButton.message = "Copiar Configuração" |
+   .retryButton.message = "Tentar Novamente" |
+   .cancelButton.message = "Cancelar" |
+   .confirmButton.message = "Confirmar" |
+   .saveButton.message = "Salvar" |
+   .closeButton.message = "Fechar" |
+   .resetButton.message = "Redefinir" |
+   .initializingStatus.message = "Inicializando..." |
+   .processingStatus.message = "Processando..." |
+   .loadingStatus.message = "Carregando..." |
+   .clearingStatus.message = "Limpando..." |
+   .cleaningStatus.message = "Faxinando..." |
+   .downloadingStatus.message = "Baixando..." |
+   .semanticEngineReadyStatus.message = "Motor Semântico Pronto" |
+   .semanticEngineInitializingStatus.message = "Inicializando Motor Semântico..." |
+   .semanticEngineInitFailedStatus.message = "Falha na Inicialização do Motor Semântico" |
+   .semanticEngineNotInitStatus.message = "Motor Semântico Não Inicializado" |
+   .initSemanticEngineButton.message = "Inicializar Motor Semântico" |
+   .reinitializeButton.message = "Reinicializar" |
+   .downloadingModelStatus.message = "Baixando Modelo... $PROGRESS$%" |
+   .switchingModelStatus.message = "Trocando de Modelo..." |
+   .modelLoadedStatus.message = "Modelo Carregado" |
+   .modelFailedStatus.message = "Falha ao Carregar Modelo" |
+   .lightweightModelDescription.message = "Modelo Multilíngue Leve" |
+   .betterThanSmallDescription.message = "Um pouco maior que o e5-small, mas com melhor desempenho" |
+   .multilingualModelDescription.message = "Modelo Semântico Multilíngue" |
+   .fastPerformance.message = "Rápido" |
+   .balancedPerformance.message = "Balanceado" |
+   .accuratePerformance.message = "Preciso" |
+   .networkErrorMessage.message = "Erro de conexão. Verifique sua rede e tente novamente" |
+   .modelCorruptedErrorMessage.message = "Arquivo do modelo corrompido ou incompleto. Tente baixar novamente" |
+   .unknownErrorMessage.message = "Erro desconhecido. Verifique se sua rede consegue acessar o HuggingFace" |
+   .permissionDeniedErrorMessage.message = "Permissão negada" |
+   .timeoutErrorMessage.message = "A operação excedeu o tempo limite" |
+   .indexedPagesLabel.message = "Páginas Indexadas" |
+   .indexSizeLabel.message = "Tamanho do Índice" |
+   .activeTabsLabel.message = "Abas Ativas" |
+   .vectorDocumentsLabel.message = "Documentos Vetoriais" |
+   .cacheSizeLabel.message = "Tamanho do Cache" |
+   .cacheEntriesLabel.message = "Entradas no Cache" |
+   .clearAllDataButton.message = "Limpar Todos os Dados" |
+   .clearAllCacheButton.message = "Limpar Todo o Cache" |
+   .cleanExpiredCacheButton.message = "Limpar Cache Expirado" |
+   .exportDataButton.message = "Exportar Dados" |
+   .importDataButton.message = "Importar Dados" |
+   .confirmClearDataTitle.message = "Confirmar Limpeza de Dados" |
+   .settingsTitle.message = "Configurações" |
+   .aboutTitle.message = "Sobre" |
+   .helpTitle.message = "Ajuda" |
+   .clearDataWarningMessage.message = "Esta operação limpará todo o conteúdo de páginas indexadas e dados vetoriais, incluindo:" |
+   .clearDataList1.message = "Índice de todo o conteúdo de texto das páginas" |
+   .clearDataList2.message = "Dados de embedding vetorial" |
+   .clearDataList3.message = "Histórico de busca e cache" |
+   .clearDataIrreversibleWarning.message = "Esta operação é irreversível! Após a limpeza, você precisará navegar novamente para reconstruir o índice." |
+   .confirmClearButton.message = "Confirmar Limpeza" |
+   .cacheDetailsLabel.message = "Detalhes do Cache" |
+   .noCacheDataMessage.message = "Nenhum dado em cache" |
+   .loadingCacheInfoStatus.message = "Carregando informações do cache..." |
+   .processingCacheStatus.message = "Processando cache..." |
+   .expiredLabel.message = "Expirado" |
+   .bookmarksBarLabel.message = "Barra de Favoritos" |
+   .newTabLabel.message = "Nova Aba" |
+   .currentPageLabel.message = "Página Atual" |
+   .menuLabel.message = "Menu" |
+   .navigationLabel.message = "Navegação" |
+   .mainContentLabel.message = "Conteúdo Principal" |
+   .languageSelectorLabel.message = "Idioma" |
+   .themeLabel.message = "Tema" |
+   .lightTheme.message = "Claro" |
+   .darkTheme.message = "Escuro" |
+   .autoTheme.message = "Automático" |
+   .advancedSettingsLabel.message = "Configurações Avançadas" |
+   .debugModeLabel.message = "Modo de Depuração" |
+   .verboseLoggingLabel.message = "Logs Detalhados" |
+   .successNotification.message = "Operação concluída com sucesso" |
+   .warningNotification.message = "Aviso: Por favor, revise antes de prosseguir" |
+   .infoNotification.message = "Informação" |
+   .configCopiedNotification.message = "Configuração copiada para a área de transferência" |
+   .dataClearedNotification.message = "Dados limpos com sucesso" |
+   .bytesUnit.message = "bytes" |
+   .kilobytesUnit.message = "KB" |
+   .megabytesUnit.message = "MB" |
+   .gigabytesUnit.message = "GB" |
+   .itemsUnit.message = "itens" |
+   .pagesUnit.message = "páginas"' \
+   _locales/en/messages.json > _locales/pt_BR/messages.json
+   
+echo "Tradução concluída com sucesso!"

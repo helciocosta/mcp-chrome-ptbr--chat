@@ -42,6 +42,7 @@ export async function initializeSemanticEngineIfCached(): Promise<boolean> {
  * Initialize default semantic engine model
  */
 export async function initializeDefaultSemanticEngine(): Promise<void> {
+  return;
   try {
     console.log('Background: Initializing default semantic engine...');
 

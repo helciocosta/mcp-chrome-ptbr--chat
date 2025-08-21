@@ -1,0 +1,446 @@
+{
+  "extensionName": {
+    "message": "chrome-mcp-server",
+    "description": "Extension name"
+  },
+  "extensionDescription": {
+    "message": "Expõe as capacidades do navegador com o seu próprio Chrome",
+    "description": "Extension description"
+  },
+  "nativeServerConfigLabel": {
+    "message": "Configuração do Servidor Nativo",
+    "description": "Main section header for native server settings"
+  },
+  "semanticEngineLabel": {
+    "message": "Motor Semântico",
+    "description": "Main section header for semantic engine"
+  },
+  "embeddingModelLabel": {
+    "message": "Modelo de Embedding",
+    "description": "Main section header for model selection"
+  },
+  "indexDataManagementLabel": {
+    "message": "Gerenciamento de Dados de Índice",
+    "description": "Main section header for data management"
+  },
+  "modelCacheManagementLabel": {
+    "message": "Gerenciamento de Cache de Modelos",
+    "description": "Main section header for cache management"
+  },
+  "statusLabel": {
+    "message": "Status",
+    "description": "Generic status label"
+  },
+  "runningStatusLabel": {
+    "message": "Status de Execução",
+    "description": "Server running status label"
+  },
+  "connectionStatusLabel": {
+    "message": "Status da Conexão",
+    "description": "Connection status label"
+  },
+  "lastUpdatedLabel": {
+    "message": "Última Atualização:",
+    "description": "Last updated timestamp label"
+  },
+  "connectButton": {
+    "message": "Conectar",
+    "description": "Connect button text"
+  },
+  "disconnectButton": {
+    "message": "Desconectar",
+    "description": "Disconnect button text"
+  },
+  "connectingStatus": {
+    "message": "Conectando...",
+    "description": "Connecting status message"
+  },
+  "connectedStatus": {
+    "message": "Conectado",
+    "description": "Connected status message"
+  },
+  "disconnectedStatus": {
+    "message": "Desconectado",
+    "description": "Disconnected status message"
+  },
+  "detectingStatus": {
+    "message": "Detectando...",
+    "description": "Detecting status message"
+  },
+  "serviceRunningStatus": {
+    "message": "Serviço Rodando (Porta: $PORT$)",
+    "description": "Service running with port number",
+    "placeholders": {
+      "port": {
+        "content": "$1",
+        "example": "12306"
+      }
+    }
+  },
+  "serviceNotConnectedStatus": {
+    "message": "Serviço Não Conectado",
+    "description": "Service not connected status"
+  },
+  "connectedServiceNotStartedStatus": {
+    "message": "Conectado, Serviço Não Iniciado",
+    "description": "Connected but service not started status"
+  },
+  "mcpServerConfigLabel": {
+    "message": "Configuração do Servidor MCP",
+    "description": "MCP server configuration section label"
+  },
+  "connectionPortLabel": {
+    "message": "Porta de Conexão",
+    "description": "Connection port input label"
+  },
+  "refreshStatusButton": {
+    "message": "Atualizar Status",
+    "description": "Refresh status button tooltip"
+  },
+  "copyConfigButton": {
+    "message": "Copiar Configuração",
+    "description": "Copy configuration button text"
+  },
+  "retryButton": {
+    "message": "Tentar Novamente",
+    "description": "Retry button text"
+  },
+  "cancelButton": {
+    "message": "Cancelar",
+    "description": "Cancel button text"
+  },
+  "confirmButton": {
+    "message": "Confirmar",
+    "description": "Confirm button text"
+  },
+  "saveButton": {
+    "message": "Salvar",
+    "description": "Save button text"
+  },
+  "closeButton": {
+    "message": "Fechar",
+    "description": "Close button text"
+  },
+  "resetButton": {
+    "message": "Redefinir",
+    "description": "Reset button text"
+  },
+  "initializingStatus": {
+    "message": "Inicializando...",
+    "description": "Initializing progress message"
+  },
+  "processingStatus": {
+    "message": "Processando...",
+    "description": "Processing progress message"
+  },
+  "loadingStatus": {
+    "message": "Carregando...",
+    "description": "Loading progress message"
+  },
+  "clearingStatus": {
+    "message": "Limpando...",
+    "description": "Clearing progress message"
+  },
+  "cleaningStatus": {
+    "message": "Faxinando...",
+    "description": "Cleaning progress message"
+  },
+  "downloadingStatus": {
+    "message": "Baixando...",
+    "description": "Downloading progress message"
+  },
+  "semanticEngineReadyStatus": {
+    "message": "Motor Semântico Pronto",
+    "description": "Semantic engine ready status"
+  },
+  "semanticEngineInitializingStatus": {
+    "message": "Inicializando Motor Semântico...",
+    "description": "Semantic engine initializing status"
+  },
+  "semanticEngineInitFailedStatus": {
+    "message": "Falha na Inicialização do Motor Semântico",
+    "description": "Semantic engine initialization failed status"
+  },
+  "semanticEngineNotInitStatus": {
+    "message": "Motor Semântico Não Inicializado",
+    "description": "Semantic engine not initialized status"
+  },
+  "initSemanticEngineButton": {
+    "message": "Inicializar Motor Semântico",
+    "description": "Initialize semantic engine button text"
+  },
+  "reinitializeButton": {
+    "message": "Reinicializar",
+    "description": "Reinitialize button text"
+  },
+  "downloadingModelStatus": {
+    "message": "Baixando Modelo... $PROGRESS$%",
+    "description": "Model download progress with percentage",
+    "placeholders": {
+      "progress": {
+        "content": "$1",
+        "example": "50"
+      }
+    }
+  },
+  "switchingModelStatus": {
+    "message": "Trocando de Modelo...",
+    "description": "Model switching progress message"
+  },
+  "modelLoadedStatus": {
+    "message": "Modelo Carregado",
+    "description": "Model successfully loaded status"
+  },
+  "modelFailedStatus": {
+    "message": "Falha ao Carregar Modelo",
+    "description": "Model failed to load status"
+  },
+  "lightweightModelDescription": {
+    "message": "Modelo Multilíngue Leve",
+    "description": "Description for lightweight model option"
+  },
+  "betterThanSmallDescription": {
+    "message": "Um pouco maior que o e5-small, mas com melhor desempenho",
+    "description": "Description for medium model option"
+  },
+  "multilingualModelDescription": {
+    "message": "Modelo Semântico Multilíngue",
+    "description": "Description for multilingual model option"
+  },
+  "fastPerformance": {
+    "message": "Rápido",
+    "description": "Fast performance indicator"
+  },
+  "balancedPerformance": {
+    "message": "Balanceado",
+    "description": "Balanced performance indicator"
+  },
+  "accuratePerformance": {
+    "message": "Preciso",
+    "description": "Accurate performance indicator"
+  },
+  "networkErrorMessage": {
+    "message": "Erro de conexão. Verifique sua rede e tente novamente",
+    "description": "Network connection error message"
+  },
+  "modelCorruptedErrorMessage": {
+    "message": "Arquivo do modelo corrompido ou incompleto. Tente baixar novamente",
+    "description": "Model corruption error message"
+  },
+  "unknownErrorMessage": {
+    "message": "Erro desconhecido. Verifique se sua rede consegue acessar o HuggingFace",
+    "description": "Unknown error fallback message"
+  },
+  "permissionDeniedErrorMessage": {
+    "message": "Permissão negada",
+    "description": "Permission denied error message"
+  },
+  "timeoutErrorMessage": {
+    "message": "A operação excedeu o tempo limite",
+    "description": "Timeout error message"
+  },
+  "indexedPagesLabel": {
+    "message": "Páginas Indexadas",
+    "description": "Number of indexed pages label"
+  },
+  "indexSizeLabel": {
+    "message": "Tamanho do Índice",
+    "description": "Index size label"
+  },
+  "activeTabsLabel": {
+    "message": "Abas Ativas",
+    "description": "Number of active tabs label"
+  },
+  "vectorDocumentsLabel": {
+    "message": "Documentos Vetoriais",
+    "description": "Number of vector documents label"
+  },
+  "cacheSizeLabel": {
+    "message": "Tamanho do Cache",
+    "description": "Cache size label"
+  },
+  "cacheEntriesLabel": {
+    "message": "Entradas no Cache",
+    "description": "Number of cache entries label"
+  },
+  "clearAllDataButton": {
+    "message": "Limpar Todos os Dados",
+    "description": "Clear all data button text"
+  },
+  "clearAllCacheButton": {
+    "message": "Limpar Todo o Cache",
+    "description": "Clear all cache button text"
+  },
+  "cleanExpiredCacheButton": {
+    "message": "Limpar Cache Expirado",
+    "description": "Clean expired cache button text"
+  },
+  "exportDataButton": {
+    "message": "Exportar Dados",
+    "description": "Export data button text"
+  },
+  "importDataButton": {
+    "message": "Importar Dados",
+    "description": "Import data button text"
+  },
+  "confirmClearDataTitle": {
+    "message": "Confirmar Limpeza de Dados",
+    "description": "Clear data confirmation dialog title"
+  },
+  "settingsTitle": {
+    "message": "Configurações",
+    "description": "Settings dialog title"
+  },
+  "aboutTitle": {
+    "message": "Sobre",
+    "description": "About dialog title"
+  },
+  "helpTitle": {
+    "message": "Ajuda",
+    "description": "Help dialog title"
+  },
+  "clearDataWarningMessage": {
+    "message": "Esta operação limpará todo o conteúdo de páginas indexadas e dados vetoriais, incluindo:",
+    "description": "Clear data warning message"
+  },
+  "clearDataList1": {
+    "message": "Índice de todo o conteúdo de texto das páginas",
+    "description": "First item in clear data list"
+  },
+  "clearDataList2": {
+    "message": "Dados de embedding vetorial",
+    "description": "Second item in clear data list"
+  },
+  "clearDataList3": {
+    "message": "Histórico de busca e cache",
+    "description": "Third item in clear data list"
+  },
+  "clearDataIrreversibleWarning": {
+    "message": "Esta operação é irreversível! Após a limpeza, você precisará navegar novamente para reconstruir o índice.",
+    "description": "Irreversible operation warning"
+  },
+  "confirmClearButton": {
+    "message": "Confirmar Limpeza",
+    "description": "Confirm clear action button"
+  },
+  "cacheDetailsLabel": {
+    "message": "Detalhes do Cache",
+    "description": "Cache details section label"
+  },
+  "noCacheDataMessage": {
+    "message": "Nenhum dado em cache",
+    "description": "No cache data available message"
+  },
+  "loadingCacheInfoStatus": {
+    "message": "Carregando informações do cache...",
+    "description": "Loading cache information status"
+  },
+  "processingCacheStatus": {
+    "message": "Processando cache...",
+    "description": "Processing cache status"
+  },
+  "expiredLabel": {
+    "message": "Expirado",
+    "description": "Expired item label"
+  },
+  "bookmarksBarLabel": {
+    "message": "Barra de Favoritos",
+    "description": "Bookmarks bar folder name"
+  },
+  "newTabLabel": {
+    "message": "Nova Aba",
+    "description": "New tab label"
+  },
+  "currentPageLabel": {
+    "message": "Página Atual",
+    "description": "Current page label"
+  },
+  "menuLabel": {
+    "message": "Menu",
+    "description": "Menu accessibility label"
+  },
+  "navigationLabel": {
+    "message": "Navegação",
+    "description": "Navigation accessibility label"
+  },
+  "mainContentLabel": {
+    "message": "Conteúdo Principal",
+    "description": "Main content accessibility label"
+  },
+  "languageSelectorLabel": {
+    "message": "Idioma",
+    "description": "Language selector label"
+  },
+  "themeLabel": {
+    "message": "Tema",
+    "description": "Theme selector label"
+  },
+  "lightTheme": {
+    "message": "Claro",
+    "description": "Light theme option"
+  },
+  "darkTheme": {
+    "message": "Escuro",
+    "description": "Dark theme option"
+  },
+  "autoTheme": {
+    "message": "Automático",
+    "description": "Auto theme option"
+  },
+  "advancedSettingsLabel": {
+    "message": "Configurações Avançadas",
+    "description": "Advanced settings section label"
+  },
+  "debugModeLabel": {
+    "message": "Modo de Depuração",
+    "description": "Debug mode toggle label"
+  },
+  "verboseLoggingLabel": {
+    "message": "Logs Detalhados",
+    "description": "Verbose logging toggle label"
+  },
+  "successNotification": {
+    "message": "Operação concluída com sucesso",
+    "description": "Generic success notification"
+  },
+  "warningNotification": {
+    "message": "Aviso: Por favor, revise antes de prosseguir",
+    "description": "Generic warning notification"
+  },
+  "infoNotification": {
+    "message": "Informação",
+    "description": "Generic info notification"
+  },
+  "configCopiedNotification": {
+    "message": "Configuração copiada para a área de transferência",
+    "description": "Configuration copied success message"
+  },
+  "dataClearedNotification": {
+    "message": "Dados limpos com sucesso",
+    "description": "Data cleared success message"
+  },
+  "bytesUnit": {
+    "message": "bytes",
+    "description": "Bytes unit"
+  },
+  "kilobytesUnit": {
+    "message": "KB",
+    "description": "Kilobytes unit"
+  },
+  "megabytesUnit": {
+    "message": "MB",
+    "description": "Megabytes unit"
+  },
+  "gigabytesUnit": {
+    "message": "GB",
+    "description": "Gigabytes unit"
+  },
+  "itemsUnit": {
+    "message": "itens",
+    "description": "Items count unit"
+  },
+  "pagesUnit": {
+    "message": "páginas",
+    "description": "Pages count unit"
+  }
+}
